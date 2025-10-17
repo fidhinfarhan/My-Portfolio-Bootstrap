@@ -7,6 +7,7 @@
     <title>Farhan's Portfolio</title>
     <!-- Bootstrap Linking -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts Linking -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,7 +59,9 @@
                 Applications.
             </p>
             <div class="d-flex justify-content-center gap-3 mb-5">
-                <a href="#contact" class="btn btn-hero btn-lg px-4 fw-medium shadow-sm">Contact Me</a>
+                <a href="/Assetes/Resume.pdf" download="/Assetes/Resume.pdf"
+                    class="btn btn-hero btn-lg px-4 fw-medium shadow-sm"><img class="icon" src="./Assetes/image.png"
+                        alt="">DOWNLOAD CV</a>
                 <a href="#project" class="btn btn-outline-primary btn-lg px-4 fw-medium btn-prj ">See Projects</a>
             </div>
         </div>
@@ -94,7 +97,7 @@
                 <!-- SKILLS SECTION -->
                 <div class="col-lg-6  d-flex justify-content-center justify-content-lg-end pt-4 pt-lg-0">
                     <div class="photo-bg">
-                        <img class="profile-photo" src="Assetes/profile.jpg" alt="Fidhin Farhan Profile Photo">
+                        <img class="profile-photo" src="images/profile.jpg" alt="Fidhin Farhan Profile Photo">
                     </div>
                 </div>
 
@@ -158,8 +161,8 @@
 
                 <div class="col-lg-6">
                     <div class="card project-card h-100">
-                        <img src="./Assetes/movie-ranking image.png"
-                            alt="Screenshot of the Movie Ranking Project Website" class="card-img-top proj-img">
+                        <img src="images/movie-ranking image.png" alt="Screenshot of the Movie Ranking Project Website"
+                            class="card-img-top proj-img">
                         <div class="card-body">
                             <h3 class="card-title fw-semibold text-primary">Movie Ranking Project</h3>
                             <a href="./Assetes/movie-ranking.html" target="_blank"
@@ -172,7 +175,7 @@
 
                 <div class="col-lg-6">
                     <div class="card project-card h-100">
-                        <img src="./Assetes/birthday-invite image.png"
+                        <img src="images/birthday-invite image.png"
                             alt="Screenshot of the Birthday Invaite Project Website" class="card-img-top proj-img">
                         <div class="card-body">
                             <h3 class="card-title fw-semibold text-primary">Birthday Invite Project</h3>
@@ -184,6 +187,85 @@
                     </div>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section  -->
+    <section class="testimonial-section" id="testimonials">
+        <div class="container">
+            <h2 class="text-center display-5 fw-bold mb-5 text-dark">Client Reviews</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="card testimonial-card">
+                                    <p class="card-text">
+                                        "Working with Farhan was an absolute pleasure. He took our design mockups and
+                                        turned them into a pixel-perfect, responsive website faster than we could have
+                                        imagined. His attention to detail and communication skills are top-notch."
+                                    </p>
+                                    <div class="mt-auto">
+                                        <div class="client-name">Jane Doe</div>
+                                        <div class="client-info">Marketing Head, Tech Solutions Inc.</div>
+                                        <div class="rating mt-1">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card testimonial-card">
+                                    <p class="card-text">
+                                        "Farhan is a talented developer who is passionate about creating great user
+                                        experiences. He provided valuable input that improved our initial concept and
+                                        delivered a high-quality product. We would gladly work with him again."
+                                    </p>
+                                    <div class="mt-auto">
+                                        <div class="client-name">John Smith</div>
+                                        <div class="client-info">Founder, Creative Minds Co.</div>
+                                        <div class="rating mt-1">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star-half-alt"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card testimonial-card">
+                                    <p class="card-text">
+                                        "The final website is not only beautiful but also incredibly fast. Farhan's
+                                        expertise in front-end development is evident in the quality of his work. Highly
+                                        recommended for any web project!"
+                                    </p>
+                                    <div class="mt-auto">
+                                        <div class="client-name">Emily White</div>
+                                        <div class="client-info">Project Manager, Digital Hub</div>
+                                        <div class="rating mt-1">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                                class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
